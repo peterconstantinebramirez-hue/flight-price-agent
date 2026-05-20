@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Streamlit App",
+      "runtimeExecutable": ".env\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "streamlit", "run", "app.py", "--server.port", "8501"],
+      "port": 8501
+    },
+    {
+      "name": "Daily Worker",
+      "runtimeExecutable": ".env\\Scripts\\python.exe",
+      "runtimeArgs": ["daily_worker.py"],
+      "port": null
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Virtual environments
+.env/
+venv/
+env/
+
+# Real secrets — never commit these
+.env.example
+credentials.json
+
+# Generated data
+data/
+config/settings.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Editor / OS
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
